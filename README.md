@@ -1,6 +1,6 @@
-# ui-skills
+# silky-ui-skills
 
-这里收的是做过、而且确实满意的界面特效和 UI 设计。每一个都拆成独立模块，附一份写给 AI 编程助手（Claude Code 等）看的 `SKILL.md`。在别的 iOS / macOS 项目里，可以直接让助手照着接进去。
+丝滑、柔和、打磨到满意为止。这里收的是做过、而且确实满意的界面特效和 UI 设计。每一个都拆成独立模块，附一份写给 AI 编程助手（Claude Code 等）看的 `SKILL.md`。在别的 iOS / macOS 项目里，可以直接让助手照着接进去。
 
 A collection of polished, reusable UI effects and design patterns, each packaged as an agent skill (`SKILL.md` plus drop-in source) for SwiftUI on iOS and macOS.
 
@@ -15,8 +15,8 @@ A collection of polished, reusable UI effects and design patterns, each packaged
 **让 Claude Code 自动发现（推荐）**：把想要的 skill 文件夹拷进 `~/.claude/skills/`：
 
 ```bash
-git clone https://github.com/hou-physics/ui-skills.git
-cp -R ui-skills/skills/frost-shockwave ~/.claude/skills/
+git clone https://github.com/hou-physics/silky-ui-skills.git
+cp -R silky-ui-skills/skills/frost-shockwave ~/.claude/skills/
 ```
 
 之后在任何项目里都可以说："用 frost-shockwave 这个 skill，给 XX 按钮加上打开时的冲击波效果"。
